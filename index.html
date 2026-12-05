@@ -75,7 +75,7 @@
     {
       "@type": "ItemList",
       "name": "HelpenX Hub · 星阵万象 · 北斗阵列服务清单",
-      "numberOfItems": 12,
+      "numberOfItems": 13,
       "itemListElement": [
         {
           "@type": "ListItem",
@@ -105,19 +105,43 @@
           "position": 2,
           "item": {
             "@type": "WebApplication",
+            "name": "NeoFlow",
+            "url": "https://flow.helpenx.com",
+            "description": "把业务流程拆成有向无环图：按依赖拆解节点、把任务下发给执行侧，再监听回传事件、推进状态并解锁下游。NeoFlow 只做编排与调度，具体任务由 NeoTask 负责拉取、执行 Handler 并上报结果，两层职责分离、可独立扩展。",
+            "keywords": "工作流编排, DAG 调度, 任务编排, 事件驱动, 状态机推进, 任务下发, 依赖管理, 工作流引擎, 异步编排, 流程编排, AI 工作流, Orchestration, Workflow Engine, NeoFlow",
+            "headline": "DAG 工作流编排引擎",
+            "featureList": [
+              "DAG 依赖拆解",
+              "并行与条件分支",
+              "任务下发与分派",
+              "事件监听与消费",
+              "状态机推进",
+              "失败重试与补偿",
+              "与 NeoTask 拉取式解耦"
+            ],
+            "codeRepository": "https://github.com/neopen/neoflow",
+            "applicationCategory": "DeveloperApplication",
+            "operatingSystem": "Web"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "item": {
+            "@type": "WebApplication",
             "name": "NeoTask",
             "url": "https://task.helpenx.com",
             "description": "先用纯 Python 把后台任务跑起来，需要分布式时再切到 Redis 共享队列——不必从第一天就部署中间件。优先级插队、延迟与 Cron 定时、多 Worker 并发、失败自动重试，任务状态可落在内存、SQLite 或 Redis，并带生命周期事件、进度上报与失败任务回收，适合 AI 生成、视频转码、批量抓取这类长任务。",
-            "keywords": "Python 任务队列, 异步任务, Celery 替代, Redis 队列, 任务调度, 定时任务, 后台任务, 分布式任务, 消息队列, asyncio 并发, 失败重试, Task Queue, Python 开源库",
+            "keywords": "Python 任务队列, 异步任务, Celery 替代, Redis 队列, 任务调度, 定时任务, 后台任务, 分布式任务, 消息队列, asyncio 并发, 失败重试, 沙箱隔离, 统一契约, 事件信封, 人工介入, 断点续跑, Task Queue, Python 开源库",
             "headline": "Python 异步任务队列",
             "featureList": [
-              "优先级插队",
-              "Cron / 延迟任务",
-              "多 Worker 并发",
-              "失败自动重试",
-              "内存 / SQLite / Redis",
-              "分布式锁与节点心跳",
-              "进度与事件上报"
+              "优先级插队与 Cron 延迟",
+              "多 Worker 并发与节点心跳",
+              "失败重试与断点续跑",
+              "沙箱隔离执行",
+              "统一契约与事件信封",
+              "人工介入暂停 / 恢复",
+              "内存 / SQLite / Redis"
             ],
             "codeRepository": "https://github.com/neopen/neotask",
             "applicationCategory": "DeveloperApplication",
@@ -126,7 +150,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 3,
+          "position": 4,
           "item": {
             "@type": "WebApplication",
             "name": "PenShot",
@@ -149,7 +173,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 4,
+          "position": 5,
           "item": {
             "@type": "WebApplication",
             "name": "PenClip",
@@ -169,7 +193,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 5,
+          "position": 6,
           "item": {
             "@type": "WebApplication",
             "name": "Helpoke 工具箱",
@@ -192,10 +216,10 @@
         },
         {
           "@type": "ListItem",
-          "position": 6,
+          "position": 7,
           "item": {
             "@type": "WebApplication",
-            "name": "Break Reminder 别坐了",
+            "name": "Breakly 别坐了",
             "url": "https://breakly.helpoke.com",
             "description": "定时提醒拒绝久坐：自定义工作时段与 10–300 分钟提醒频率，到点弹框置顶，可开启强制锁屏倒计时，配合桌面通知与声音提示。每日打卡、连续天数与本周完成率自动统计，Web 与桌面三端可用。",
             "keywords": "防久坐, 久坐提醒, 定时提醒, 强制休息, 锁屏提醒, 健康打卡, 休息提醒, 桌面应用, break reminder, 效率工具",
@@ -216,7 +240,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 7,
+          "position": 8,
           "item": {
             "@type": "WebApplication",
             "name": "Spring Boot JPA Plus",
@@ -240,7 +264,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 8,
+          "position": 9,
           "item": {
             "@type": "Blog",
             "name": "余一叶知秋尽",
@@ -260,7 +284,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 9,
+          "position": 10,
           "item": {
             "@type": "WebApplication",
             "name": "智慧城市管理平台",
@@ -281,7 +305,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 10,
+          "position": 11,
           "item": {
             "@type": "WebApplication",
             "name": "智慧安检运营管理平台",
@@ -302,7 +326,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 11,
+          "position": 12,
           "item": {
             "@type": "WebApplication",
             "name": "汇通物流 TMS",
@@ -324,7 +348,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 12,
+          "position": 13,
           "item": {
             "@type": "WebApplication",
             "name": "Sailfish ERP",
@@ -792,7 +816,7 @@
           </svg>
           <span class="cmicro__sat" style="--x:88%;--y:12%" aria-hidden="true"><i aria-hidden="true"></i>CONTROL PLANE</span>
           <span class="cmicro__sat" style="--x:88%;--y:88%" aria-hidden="true"><i aria-hidden="true"></i>DATA PLANE</span>
-          <button class="ctrack ctrack--planned" type="button" data-stage="flow" data-site="neoflow" data-star="tianshu" aria-pressed="false" aria-label="筛选 NeoFlow，定位到卡片" style="--accent:#6f5bb8;--x:32%;--y:28%"><span class="ctrack__node" aria-hidden="true"><span class="ctrack__char">编</span></span><span class="ctrack__label"><span class="ctrack__name">编 · DAG 编排</span><span class="ctrack__site">NeoFlow</span></span></button>
+          <button class="ctrack" type="button" data-stage="flow" data-site="neoflow" data-star="tianshu" aria-pressed="false" aria-label="筛选 NeoFlow，定位到卡片" style="--accent:#6f5bb8;--x:32%;--y:28%"><span class="ctrack__node" aria-hidden="true"><span class="ctrack__char">编</span></span><span class="ctrack__label"><span class="ctrack__name">编 · DAG 编排</span><span class="ctrack__site">NeoFlow</span></span></button>
           <button class="ctrack" type="button" data-stage="task" data-site="neotask" data-star="tianshu" aria-pressed="false" aria-label="筛选 NeoTask，定位到卡片" style="--accent:#6f5bb8;--x:50%;--y:50%"><span class="ctrack__node" aria-hidden="true"><span class="ctrack__char">行</span></span><span class="ctrack__label"><span class="ctrack__name">行 · 任务队列</span><span class="ctrack__site">NeoTask</span></span></button>
           <button class="ctrack" type="button" data-stage="store" data-site="jpa-plus" data-star="tianshu" aria-pressed="false" aria-label="筛选 Spring Boot JPA Plus，定位到卡片" style="--accent:#6f5bb8;--x:68%;--y:72%"><span class="ctrack__node" aria-hidden="true"><span class="ctrack__char">存</span></span><span class="ctrack__label"><span class="ctrack__name">存 · 数据访问</span><span class="ctrack__site">Spring Boot JPA Plus</span></span></button>
           <span class="constellation__axis" aria-hidden="true">天枢 · 编排 · 执行 · 持久</span>
@@ -839,7 +863,7 @@
           <span class="cmicro__sat" style="--x:22%;--y:74%" aria-hidden="true"><i aria-hidden="true"></i>零上传</span>
           <span class="cmicro__sat" style="--x:78%;--y:26%" aria-hidden="true"><i aria-hidden="true"></i>即开即用</span>
           <button class="ctrack" type="button" data-stage="tools" data-site="helpoke" data-star="tianquan" aria-pressed="false" aria-label="筛选 Helpoke 工具箱，定位到卡片" style="--accent:#b4690e;--x:24%;--y:50%"><span class="ctrack__node" aria-hidden="true"><span class="ctrack__char">工</span></span><span class="ctrack__label"><span class="ctrack__name">工 · 在线工具箱</span><span class="ctrack__site">Helpoke 工具箱</span></span></button>
-          <button class="ctrack" type="button" data-stage="sit" data-site="break-reminder" data-star="tianquan" aria-pressed="false" aria-label="筛选 Break Reminder 别坐了，定位到卡片" style="--accent:#b4690e;--x:76%;--y:50%"><span class="ctrack__node" aria-hidden="true"><span class="ctrack__char">憩</span></span><span class="ctrack__label"><span class="ctrack__name">憩 · 防久坐提醒</span><span class="ctrack__site">Break Reminder 别坐了</span></span></button>
+          <button class="ctrack" type="button" data-stage="sit" data-site="break-reminder" data-star="tianquan" aria-pressed="false" aria-label="筛选 Breakly 别坐了，定位到卡片" style="--accent:#b4690e;--x:76%;--y:50%"><span class="ctrack__node" aria-hidden="true"><span class="ctrack__char">憩</span></span><span class="ctrack__label"><span class="ctrack__name">憩 · 防久坐提醒</span><span class="ctrack__site">Breakly 别坐了</span></span></button>
           <span class="constellation__axis" aria-hidden="true">天权 · 即开 · 本地 · 零上传</span>
           <span class="constellation__meta" aria-hidden="true">2 节点 · 点按定位</span>
         </div>
@@ -1073,8 +1097,8 @@
     </p>
     <div class="grid" id="grid">
       <!-- CARDS-GRID:START 本区块由 sites.json 预渲染，供不执行 JS 的爬虫与首屏使用，JS 加载后重绘，请勿手改 -->
-      <div class="card card--wide card--planned" style="--accent:#8b98a9"><div class="card__lead"><div class="card__id"><span class="card__icon" aria-hidden="true">N</span><span class="card__idtext"><span class="card__titlerow"><span class="card__name">NeoFlow</span><span class="status-tag status-tag--planned">规划中</span></span><span class="card__meta"><span class="card__domain">flow.helpenx.com</span><span class="card__star" style="--star:#6f5bb8" title="天枢 · 开源引擎"><span class="card__star-dot" aria-hidden="true"></span>天枢</span></span></span></div><span class="card__thumb"><img src="./assets/img/neoflow-dag.svg" alt="NeoFlow 编排示意：DAG 拆解并下发任务，NeoTask 拉取执行 Handler 后回传事件，NeoFlow 据此推进状态" width="480" height="300" loading="lazy" decoding="async"></span></div><div class="card__main"><span class="card__tagline">DAG 工作流编排引擎</span><p class="card__desc">把业务流程拆成有向无环图：按依赖拆解节点、把任务下发给执行侧，再监听回传事件、推进状态并解锁下游。NeoFlow 只做编排与调度，具体任务由 NeoTask 负责拉取、执行 Handler 并上报结果，两层职责分离、可独立扩展。</p><ul class="card__features"><li>DAG 依赖拆解</li><li>并行与条件分支</li><li>任务下发与分派</li><li>事件监听与消费</li><li>状态机推进</li><li>失败重试与补偿</li><li>与 NeoTask 拉取式解耦</li></ul></div></div>
-      <a class="card card--wide" href="https://task.helpenx.com" target="_blank" rel="noopener" style="--accent:#6f5bb8"><div class="card__lead"><div class="card__id"><span class="card__icon" aria-hidden="true">N</span><span class="card__idtext"><span class="card__titlerow"><span class="card__name">NeoTask</span><span class="status-tag status-tag--iterating">迭代中</span></span><span class="card__meta"><span class="card__domain">task.helpenx.com</span><span class="card__star" style="--star:#6f5bb8" title="天枢 · 开源引擎"><span class="card__star-dot" aria-hidden="true"></span>天枢</span></span></span></div><span class="card__thumb"><img src="./assets/img/neotask-queue.svg" alt="NeoTask 异步任务队列示意：业务代码投递任务、优先级队列、多 Worker 消费与失败退避重试" width="480" height="300" loading="lazy" decoding="async"></span></div><div class="card__main"><span class="card__tagline">Python 异步任务队列</span><p class="card__desc">先用纯 Python 把后台任务跑起来，需要分布式时再切到 Redis 共享队列——不必从第一天就部署中间件。优先级插队、延迟与 Cron 定时、多 Worker 并发、失败自动重试，任务状态可落在内存、SQLite 或 Redis，并带生命周期事件、进度上报与失败任务回收，适合 AI 生成、视频转码、批量抓取这类长任务。</p><ul class="card__features"><li>优先级插队</li><li>Cron / 延迟任务</li><li>多 Worker 并发</li><li>失败自动重试</li><li>内存 / SQLite / Redis</li><li>分布式锁与节点心跳</li><li>进度与事件上报</li></ul><span class="card__repo" title="源码仓库：https://github.com/neopen/neotask"><svg width="13" height="13" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>github.com/neopen/neotask</span></div><span class="card__arrow" aria-hidden="true">↗</span></a>
+      <a class="card card--wide" href="https://flow.helpenx.com" target="_blank" rel="noopener" style="--accent:#6f5bb8"><div class="card__lead"><div class="card__id"><span class="card__icon" aria-hidden="true">N</span><span class="card__idtext"><span class="card__titlerow"><span class="card__name">NeoFlow</span><span class="status-tag status-tag--dev">开发中</span></span><span class="card__meta"><span class="card__domain">flow.helpenx.com</span><span class="card__star" style="--star:#6f5bb8" title="天枢 · 开源引擎"><span class="card__star-dot" aria-hidden="true"></span>天枢</span></span></span></div><span class="card__thumb"><img src="./assets/img/neoflow-dag.svg" alt="NeoFlow 编排示意：DAG 拆解并下发任务，NeoTask 拉取执行 Handler 后回传事件，NeoFlow 据此推进状态" width="480" height="300" loading="lazy" decoding="async"></span></div><div class="card__main"><span class="card__tagline">DAG 工作流编排引擎</span><p class="card__desc">把业务流程拆成有向无环图：按依赖拆解节点、把任务下发给执行侧，再监听回传事件、推进状态并解锁下游。NeoFlow 只做编排与调度，具体任务由 NeoTask 负责拉取、执行 Handler 并上报结果，两层职责分离、可独立扩展。</p><ul class="card__features"><li>DAG 依赖拆解</li><li>并行与条件分支</li><li>任务下发与分派</li><li>事件监听与消费</li><li>状态机推进</li><li>失败重试与补偿</li><li>与 NeoTask 拉取式解耦</li></ul><span class="card__repo" title="源码仓库：https://github.com/neopen/neoflow"><svg width="13" height="13" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>github.com/neopen/neoflow</span></div><span class="card__arrow" aria-hidden="true">↗</span></a>
+      <a class="card card--wide" href="https://task.helpenx.com" target="_blank" rel="noopener" style="--accent:#6f5bb8"><div class="card__lead"><div class="card__id"><span class="card__icon" aria-hidden="true">N</span><span class="card__idtext"><span class="card__titlerow"><span class="card__name">NeoTask</span><span class="status-tag status-tag--iterating">迭代中</span></span><span class="card__meta"><span class="card__domain">task.helpenx.com</span><span class="card__star" style="--star:#6f5bb8" title="天枢 · 开源引擎"><span class="card__star-dot" aria-hidden="true"></span>天枢</span></span></span></div><span class="card__thumb"><img src="./assets/img/neotask-queue.svg" alt="NeoTask 异步任务队列示意：业务代码投递任务、优先级队列、多 Worker 消费与失败退避重试" width="480" height="300" loading="lazy" decoding="async"></span></div><div class="card__main"><span class="card__tagline">Python 异步任务队列</span><p class="card__desc">先用纯 Python 把后台任务跑起来，需要分布式时再切到 Redis 共享队列——不必从第一天就部署中间件。优先级插队、延迟与 Cron 定时、多 Worker 并发、失败自动重试，任务状态可落在内存、SQLite 或 Redis，并带生命周期事件、进度上报与失败任务回收，适合 AI 生成、视频转码、批量抓取这类长任务。</p><ul class="card__features"><li>优先级插队与 Cron 延迟</li><li>多 Worker 并发与节点心跳</li><li>失败重试与断点续跑</li><li>沙箱隔离执行</li><li>统一契约与事件信封</li><li>人工介入暂停 / 恢复</li><li>内存 / SQLite / Redis</li></ul><span class="card__repo" title="源码仓库：https://github.com/neopen/neotask"><svg width="13" height="13" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>github.com/neopen/neotask</span></div><span class="card__arrow" aria-hidden="true">↗</span></a>
       <div class="card card--planned" style="--accent:#8b98a9"><div class="card__id"><span class="card__icon" aria-hidden="true"><svg class="card__glyph" viewBox="0 0 24 24" aria-hidden="true"><use href="#hx-i-pen"></use></svg></span><span class="card__idtext"><span class="card__titlerow"><span class="card__name">PenPlot</span><span class="status-tag status-tag--planned">规划中</span></span><span class="card__meta"><span class="card__domain">plot.helpenx.com</span><span class="card__star" style="--star:#0a7494" title="天璇 · 星阵视界 AIGC 平台"><span class="card__star-dot" aria-hidden="true"></span>天璇</span></span></span></div><div class="card__main"><span class="card__tagline">剧情创作 · 从念头到故事线</span><p class="card__desc">把创意孵化成可拍摄的故事：梳理故事线、打磨情节节点，输出结构化剧本骨架。剧本先按结构模板自检自修，创作取舍转人工，确认后再进入分镜。</p><ul class="card__features"><li>故事线梳理</li><li>情节节点打磨</li><li>结构化剧本骨架</li><li>起承转合设计</li><li>剧本自检自修</li><li>人工修正介入</li></ul></div></div>
       <a class="card" href="https://shot.helpenx.com" target="_blank" rel="noopener" style="--accent:#0a7494"><div class="card__id"><span class="card__icon" aria-hidden="true"><svg class="card__glyph" viewBox="0 0 24 24" aria-hidden="true"><use href="#hx-i-frames"></use></svg></span><span class="card__idtext"><span class="card__titlerow"><span class="card__name">PenShot</span><span class="status-tag status-tag--dev">开发中</span></span><span class="card__meta"><span class="card__domain">shot.helpenx.com</span><span class="card__star" style="--star:#0a7494" title="天璇 · 星阵视界 AIGC 平台"><span class="card__star-dot" aria-hidden="true"></span>天璇</span></span></span></div><div class="card__main"><span class="card__tagline">剧本分镜 · 把文字翻译成镜头</span><p class="card__desc">把剧本拆成逐镜可投产的分场脚本，保持人物、场景与运镜一致，直接输出适配主流视频模型的提示词。分镜先自检自修，判断不了的转人工调整。</p><ul class="card__features"><li>多 Agent 流水线</li><li>一致性记忆</li><li>模型适配</li><li>SDK &amp; API</li><li>分镜自检自修</li><li>人工修正介入</li></ul><span class="card__repo" title="源码仓库：https://github.com/neopen/story-shot-agent"><svg width="13" height="13" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>github.com/neopen/story-shot-agent</span></div><span class="card__arrow" aria-hidden="true">↗</span></a>
       <div class="card card--planned" style="--accent:#8b98a9"><div class="card__id"><span class="card__icon" aria-hidden="true"><svg class="card__glyph" viewBox="0 0 24 24" aria-hidden="true"><use href="#hx-i-play"></use></svg></span><span class="card__idtext"><span class="card__titlerow"><span class="card__name">PenGen</span><span class="status-tag status-tag--design">设计中</span></span><span class="card__meta"><span class="card__domain">gen.helpenx.com</span><span class="card__star" style="--star:#0a7494" title="天璇 · 星阵视界 AIGC 平台"><span class="card__star-dot" aria-hidden="true"></span>天璇</span></span></span></div><div class="card__main"><span class="card__tagline">视频生成 · 把分镜变成画面</span><p class="card__desc">承接分镜表驱动视频模型产出画面，是整条链上算力最密集、也最接近成品的一环：每个 shot 在这里被生成、渲染，被赋予光影与运动。</p><ul class="card__features"><li>多模型路由</li><li>关键帧生成</li><li>镜头级重生成</li><li>跨镜头一致性</li></ul></div></div>
@@ -1085,7 +1109,7 @@
       <div class="card card--planned" style="--accent:#8b98a9"><div class="card__id"><span class="card__icon" aria-hidden="true"><svg class="card__glyph" viewBox="0 0 24 24" aria-hidden="true"><use href="#hx-i-id"></use></svg></span><span class="card__idtext"><span class="card__titlerow"><span class="card__name">摇光计划</span><span class="status-tag status-tag--planned">规划中</span></span><span class="card__meta"><span class="card__domain">studio.helpenx.com</span><span class="card__star" style="--star:#8a6ba8" title="摇光 · 创作者计划"><span class="card__star-dot" aria-hidden="true"></span>摇光</span></span></span></div><div class="card__main"><span class="card__tagline">星阵视界创作者扶持计划</span><p class="card__desc">面向使用星阵视界创作短剧与模板的创作者：首批内测名额、官方模板与资产授权、作品在工坊首页展示，模板被套用后获得分成。计划按季度招募，权益与名额公开，不收取报名费。</p><ul class="card__features"><li>首批内测名额</li><li>官方模板与资产授权</li><li>工坊首页展示位</li><li>模板套用分成</li><li>季度招募与公示</li><li>创作者交流群</li></ul></div></div>
       <div class="grid__divider" role="separator"><span class="grid__divider-rule" aria-hidden="true"></span></div>
       <a class="card" href="https://helpoke.com" target="_blank" rel="noopener" style="--accent:#087a43"><div class="card__id"><span class="card__icon" aria-hidden="true">H</span><span class="card__idtext"><span class="card__titlerow"><span class="card__name">Helpoke 工具箱</span><span class="status-tag status-tag--live">已上线</span></span><span class="card__meta"><span class="card__domain">helpoke.com</span><span class="card__star" style="--star:#b4690e" title="天权 · 数字工具箱"><span class="card__star-dot" aria-hidden="true"></span>天权</span></span></span></div><div class="card__main"><span class="card__tagline">浏览器端在线工具箱</span><p class="card__desc">浏览器端在线工具箱：图片压缩与格式转换、视频转 GIF、JSON 格式化、Base64 / URL 编解码、二维码、时间戳与加解密等处理全部在本地完成，文件不离开设备，打开即用、无需注册。</p><ul class="card__features"><li>图片压缩 / 格式转换</li><li>视频转 GIF</li><li>JSON 格式化与校验</li><li>Base64 / URL 编解码</li><li>二维码生成与解析</li><li>时间戳换算</li><li>本地处理 · 离线可用</li></ul></div><span class="card__arrow" aria-hidden="true">↗</span></a>
-      <a class="card" href="https://breakly.helpoke.com" target="_blank" rel="noopener" style="--accent:#087a43"><div class="card__id"><span class="card__icon" aria-hidden="true"><svg class="card__glyph" viewBox="0 0 24 24" aria-hidden="true"><use href="#hx-i-bell"></use></svg></span><span class="card__idtext"><span class="card__titlerow"><span class="card__name">Break Reminder 别坐了</span><span class="status-tag status-tag--iterating">迭代中</span></span><span class="card__meta"><span class="card__domain">breakly.helpoke.com</span><span class="card__star" style="--star:#b4690e" title="天权 · 数字工具箱"><span class="card__star-dot" aria-hidden="true"></span>天权</span></span></span></div><div class="card__main"><span class="card__tagline">防久坐 · 强制起身活动</span><p class="card__desc">定时提醒拒绝久坐：自定义工作时段与 10–300 分钟提醒频率，到点弹框置顶，可开启强制锁屏倒计时，配合桌面通知与声音提示。每日打卡、连续天数与本周完成率自动统计，Web 与桌面三端可用。</p><ul class="card__features"><li>强制锁屏提醒</li><li>自定义时段与频率</li><li>桌面通知 + 声音</li><li>每日打卡统计</li><li>本周完成率</li><li>Web / 桌面三端</li><li>数据本地持久化</li></ul><span class="card__repo" title="源码仓库：https://github.com/neopen/break-reminder"><svg width="13" height="13" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>github.com/neopen/break-reminder</span></div><span class="card__arrow" aria-hidden="true">↗</span></a>
+      <a class="card" href="https://breakly.helpoke.com" target="_blank" rel="noopener" style="--accent:#087a43"><div class="card__id"><span class="card__icon" aria-hidden="true"><svg class="card__glyph" viewBox="0 0 24 24" aria-hidden="true"><use href="#hx-i-bell"></use></svg></span><span class="card__idtext"><span class="card__titlerow"><span class="card__name">Breakly 别坐了</span><span class="status-tag status-tag--iterating">迭代中</span></span><span class="card__meta"><span class="card__domain">breakly.helpoke.com</span><span class="card__star" style="--star:#b4690e" title="天权 · 数字工具箱"><span class="card__star-dot" aria-hidden="true"></span>天权</span></span></span></div><div class="card__main"><span class="card__tagline">防久坐 · 强制起身活动</span><p class="card__desc">定时提醒拒绝久坐：自定义工作时段与 10–300 分钟提醒频率，到点弹框置顶，可开启强制锁屏倒计时，配合桌面通知与声音提示。每日打卡、连续天数与本周完成率自动统计，Web 与桌面三端可用。</p><ul class="card__features"><li>强制锁屏提醒</li><li>自定义时段与频率</li><li>桌面通知 + 声音</li><li>每日打卡统计</li><li>本周完成率</li><li>Web / 桌面三端</li><li>数据本地持久化</li></ul><span class="card__repo" title="源码仓库：https://github.com/neopen/break-reminder"><svg width="13" height="13" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>github.com/neopen/break-reminder</span></div><span class="card__arrow" aria-hidden="true">↗</span></a>
       <a class="card" href="https://jpa.helpenx.com/" target="_blank" rel="noopener" style="--accent:#6f5bb8"><div class="card__id"><span class="card__icon" aria-hidden="true"><svg class="card__glyph" viewBox="0 0 24 24" aria-hidden="true"><use href="#hx-i-db"></use></svg></span><span class="card__idtext"><span class="card__titlerow"><span class="card__name">Spring Boot JPA Plus</span><span class="status-tag status-tag--test">测试中</span></span><span class="card__meta"><span class="card__domain">jpa.helpenx.com</span><span class="card__star" style="--star:#6f5bb8" title="天枢 · 开源引擎"><span class="card__star-dot" aria-hidden="true"></span>天枢</span></span></span></div><div class="card__main"><span class="card__tagline">Spring Data JPA 增强工具包</span><p class="card__desc">基于 Spring Data JPA 的模块化增强工具包：简化 CRUD 与批量读写，封装 Criteria 动态查询、Entity-VO 转换与分页响应，支持 HQL / SQL 扩展与自动装配，starter 一键引入、模块按需选用。</p><ul class="card__features"><li>CRUD 与批量处理</li><li>Criteria 动态查询</li><li>Entity-VO 转换</li><li>分页查询封装</li><li>HQL / SQL 扩展</li><li>自动装配 Starter</li><li>模块化按需引入</li></ul><span class="card__repo" title="源码仓库：https://github.com/neopen/spring-boot-jpa-plus"><svg width="13" height="13" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>github.com/neopen/spring-boot-jpa-plus</span></div><span class="card__arrow" aria-hidden="true">↗</span></a>
       <div class="grid__divider" role="separator"><span class="grid__divider-label">平台服务</span><span class="grid__divider-note">账号 · 网关 · 开放能力 · 3</span><span class="grid__divider-rule" aria-hidden="true"></span></div>
       <div class="card card--planned" style="--accent:#8b98a9"><div class="card__id"><span class="card__icon" aria-hidden="true"><svg class="card__glyph" viewBox="0 0 24 24" aria-hidden="true"><use href="#hx-i-id"></use></svg></span><span class="card__idtext"><span class="card__titlerow"><span class="card__name">HelpenX ID</span><span class="status-tag status-tag--planned">规划中</span></span><span class="card__meta"><span class="card__domain">id.helpenx.com</span><span class="card__star" style="--star:#4f6ae0" title="天玑 · 平台总线"><span class="card__star-dot" aria-hidden="true"></span>天玑</span></span></span></div><div class="card__main"><span class="card__tagline">统一账号与身份中心</span><p class="card__desc">七个模块共用一套身份：单点登录、设备与密钥管理、授权范围控制，一次登录即可在 Studio、工具箱与开放平台之间切换，不必为每个产品单独注册。</p><ul class="card__features"><li>单点登录 SSO</li><li>统一用户与设备</li><li>API Key 与密钥托管</li><li>授权范围与角色</li><li>登录审计</li><li>跨产品会话同步</li></ul></div></div>
@@ -1113,7 +1137,7 @@
   <div class="site-footer__inner">
   <nav class="footnav" aria-label="北斗阵列 · 七星直达">
     <!-- FOOTNAV:START 本区块由 sites.json 生成，改配置后运行 node scripts/apply-config.js，请勿手改 -->
-    <a class="footstar" href="https://task.helpenx.com" target="_blank" rel="noopener" style="--accent:#6f5bb8"><span class="footstar__name">天枢</span><span class="footstar__line">开源引擎</span><span class="footstar__site">NeoTask</span></a>
+    <a class="footstar" href="https://flow.helpenx.com" target="_blank" rel="noopener" style="--accent:#6f5bb8"><span class="footstar__name">天枢</span><span class="footstar__line">开源引擎</span><span class="footstar__site">NeoFlow</span></a>
     <a class="footstar" href="https://studio.helpenx.com" target="_blank" rel="noopener" style="--accent:#0a7494"><span class="footstar__name">天璇</span><span class="footstar__line">AIGC 平台</span><span class="footstar__site">星阵视界 Studio</span></a>
     <a class="footstar" href="#constellation" style="--accent:#4f6ae0"><span class="footstar__name">天玑</span><span class="footstar__line">平台总线</span><span class="footstar__site">规划中 · 查看星图</span></a>
     <a class="footstar" href="https://helpoke.com" target="_blank" rel="noopener" style="--accent:#b4690e"><span class="footstar__name">天权</span><span class="footstar__line">数字工具</span><span class="footstar__site">Helpoke 工具箱</span></a>
@@ -1578,8 +1602,7 @@
       "name": "NeoFlow",
       "url": "https://flow.helpenx.com",
       "category": "oss",
-      "status": "planned",
-      "deployed": false,
+      "status": "dev",
       "span": "full",
       "tagline": "DAG 工作流编排引擎",
       "description": "把业务流程拆成有向无环图：按依赖拆解节点、把任务下发给执行侧，再监听回传事件、推进状态并解锁下游。NeoFlow 只做编排与调度，具体任务由 NeoTask 负责拉取、执行 Handler 并上报结果，两层职责分离、可独立扩展。",
@@ -1588,7 +1611,8 @@
       "image": "./assets/img/neoflow-dag.svg",
       "imageWidth": 480,
       "imageHeight": 300,
-      "imageAlt": "NeoFlow 编排示意：DAG 拆解并下发任务，NeoTask 拉取执行 Handler 后回传事件，NeoFlow 据此推进状态"
+      "imageAlt": "NeoFlow 编排示意：DAG 拆解并下发任务，NeoTask 拉取执行 Handler 后回传事件，NeoFlow 据此推进状态",
+      "repo": "https://github.com/neopen/neoflow"
     },
     {
       "id": "neotask",
@@ -1599,8 +1623,8 @@
       "span": "full",
       "tagline": "Python 异步任务队列",
       "description": "先用纯 Python 把后台任务跑起来，需要分布式时再切到 Redis 共享队列——不必从第一天就部署中间件。优先级插队、延迟与 Cron 定时、多 Worker 并发、失败自动重试，任务状态可落在内存、SQLite 或 Redis，并带生命周期事件、进度上报与失败任务回收，适合 AI 生成、视频转码、批量抓取这类长任务。",
-      "features": ["优先级插队", "Cron / 延迟任务", "多 Worker 并发", "失败自动重试", "内存 / SQLite / Redis", "分布式锁与节点心跳", "进度与事件上报"],
-      "keywords": ["Python 任务队列", "异步任务", "Celery 替代", "Redis 队列", "任务调度", "定时任务", "后台任务", "分布式任务", "消息队列", "asyncio 并发", "失败重试", "Task Queue", "Python 开源库"],
+      "features": ["优先级插队与 Cron 延迟", "多 Worker 并发与节点心跳", "失败重试与断点续跑", "沙箱隔离执行", "统一契约与事件信封", "人工介入暂停 / 恢复", "内存 / SQLite / Redis"],
+      "keywords": ["Python 任务队列", "异步任务", "Celery 替代", "Redis 队列", "任务调度", "定时任务", "后台任务", "分布式任务", "消息队列", "asyncio 并发", "失败重试", "沙箱隔离", "统一契约", "事件信封", "人工介入", "断点续跑", "Task Queue", "Python 开源库"],
       "image": "./assets/img/neotask-queue.svg",
       "imageWidth": 480,
       "imageHeight": 300,
@@ -1724,7 +1748,7 @@
     },
     {
       "id": "break-reminder",
-      "name": "Break Reminder 别坐了",
+      "name": "Breakly 别坐了",
       "url": "https://breakly.helpoke.com",
       "category": "tools",
       "status": "iterating",
