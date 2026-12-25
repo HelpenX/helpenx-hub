@@ -504,7 +504,7 @@
       <div class="arch-sec__head">
         <span class="arch-sec__eyebrow">DATA CONTRACTS</span>
         <h2 class="arch-sec__title" id="contracts-title">六环之间只交换契约，不互相调用</h2>
-        <p class="arch-sec__note">契约是唯一的耦合点：上游只承诺字段结构，不暴露内部实现。落地时用 JSON Schema 固化版本，字段演进走兼容升级，重跑与回退都从契约快照恢复。</p>
+        <p class="arch-sec__note">契约是唯一的耦合点：上游只承诺字段结构，不暴露内部实现。契约以 JSON Schema 2020-12 固化版本，统一发布在 <a href="https://contracts.helpenx.com/" target="_blank" rel="noopener">contracts.helpenx.com</a>；字段演进走兼容升级，重跑与回退都从契约快照恢复。</p>
       </div>
       <div class="arch-table-wrap" role="region" aria-label="六环数据契约表" tabindex="0">
         <table class="arch-table">

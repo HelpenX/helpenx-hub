@@ -2009,6 +2009,7 @@ main { max-width: var(--maxw); margin: 0 auto; padding: 0 32px; }
   font-size: 19px; font-weight: 680; letter-spacing: -0.01em; line-height: 1.4; color: var(--ink);
 }
 .arch-sec__note { margin: 0; font-size: 13.5px; line-height: 1.85; color: var(--text-dim); }
+.arch-sec__note a { color: var(--cyan); text-decoration: underline; text-underline-offset: 3px; }
 .arch-sec--notes .arch-notes { margin-top: 0; }
 
 /* 生命周期：七步可点，联动架构板高亮 */

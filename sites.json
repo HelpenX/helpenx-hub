@@ -21,7 +21,7 @@
     }
   },
   "reserved": {
-    "note": "预留位只做规划记录，不渲染、不计入 23 项服务；拿到正式名称与 URL 后再迁入 sites。",
+    "note": "预留位只做规划记录，不渲染、不计入 24 项服务；拿到正式名称与 URL 后再迁入 sites。",
     "names": [
       { "name": "星阵云", "use": "托管运行时 / 云端工作室" }
     ],
@@ -36,14 +36,14 @@
     },
     "capabilities": {
       "tianxuan": "角色形象、语音、视频与素材加工管线",
-      "tianji": "账号、模型网关、配额、计费与审计",
+      "tianji": "账号、契约、模型网关、配额、计费与审计",
       "yuheng": "角色设定库、内容规范、评测与免责声明"
     }
   },
   "seo": {
     "title": "HelpenX Hub · 星阵万象 | 北斗七星生态 · AIGC 创意、平台总线与开源工具",
-    "description": "HelpenX Hub 星阵万象：聚七星之阵，启万象之境。以北斗七星为引，天枢开源引擎、星阵视界 AIGC 平台（Studio 总控、启绘铸韵织鉴藏七星轨与星阵工坊）、天玑平台总线、天权数字工具、玉衡内容与知识、开阳行业方案、摇光创作者计划，23 项服务一触即达。",
-    "keywords": ["HelpenX", "HelpenX Hub", "星阵万象", "星阵视界", "星阵工坊", "北斗七星", "北斗阵列", "七星阵列", "七星生态", "七主星", "天枢", "天璇", "天玑", "天权", "玉衡", "开阳", "摇光", "摇光计划", "创作者扶持", "平台总线", "统一账号", "AI 网关", "模型网关", "开放平台", "MCP", "七星轨", "星阵视界七星轨", "AIGC Studio", "AIGC 创意", "短剧 AI 生成", "AI 分镜", "AIGC 生产编排", "数字资产", "模板市场", "创作社区", "工作流编排", "DAG 调度", "Python 任务队列", "在线工具箱", "防久坐提醒", "Spring Boot JPA", "智慧城市", "智慧安检", "TMS 运输管理系统", "电商 ERP", "技术博客", "开源项目"],
+    "description": "HelpenX Hub 星阵万象：聚七星之阵，启万象之境。以北斗七星为引，天枢开源引擎、星阵视界 AIGC 平台（Studio 总控、启绘铸韵织鉴藏七星轨与星阵工坊）、天玑平台总线、天权数字工具、玉衡内容与知识、开阳行业方案、摇光创作者计划，24 项服务一触即达。",
+    "keywords": ["HelpenX", "HelpenX Hub", "星阵万象", "星阵视界", "星阵工坊", "北斗七星", "北斗阵列", "七星生态", "七主星", "天枢", "天璇", "天玑", "天权", "玉衡", "开阳", "摇光", "摇光计划", "创作者扶持", "平台总线", "统一账号", "统一契约", "AI 网关", "模型网关", "开放平台", "MCP", "七星轨", "星阵视界七星轨", "AIGC Studio", "AIGC 创意", "短剧 AI 生成", "AI 分镜", "AIGC 生产编排", "数字资产", "模板市场", "创作社区", "工作流编排", "DAG 调度", "Python 任务队列", "在线工具箱", "防久坐提醒", "Spring Boot JPA", "智慧城市", "智慧安检", "TMS 运输管理系统", "电商 ERP", "技术博客", "开源项目"],
     "url": "https://helpenx.com/",
     "socialTitle": "HelpenX Hub · 星阵万象",
     "socialDescription": "聚七星之阵，启万象之境",
@@ -53,7 +53,7 @@
     "imageHeight": 600,
     "imageType": "image/jpeg",
     "twitterImage": "https://helpenx.com/assets/img/share-cover.jpg",
-    "twitterImageAlt": "HelpenX Hub · 星阵万象：七星阵列徽章，聚七星之阵，启万象之境，北斗七星生态 23 项服务一触即达",
+    "twitterImageAlt": "HelpenX Hub · 星阵万象：七星阵列徽章，聚七星之阵，启万象之境，北斗七星生态 24 项服务一触即达",
     "logo": "https://helpenx.com/assets/img/brand-mark.png",
     "lastmod": "2026-11-17",
     "name": "HelpenX Hub · 星阵万象",
@@ -62,7 +62,7 @@
   },
   "constellation": {
     "eyebrow": "北斗阵列 · 七主星",
-    "title": "七主星领航，23 项服务各归其位",
+    "title": "七主星领航，24 项服务各归其位",
     "lead": "七星各司其职：天枢管开源引擎，天璇以星阵视界承载 AIGC 生产与工坊，天玑管平台总线，天权管数字工具，玉衡沉淀内容与知识，开阳承载行业方案，摇光以创作者计划试验新可能。",
     "hint": "点主星在下方展开各自的星图，点节点筛选服务，点辅星直达项目；点同一颗主星或「收起星图」回到全部。",
     "links": [
@@ -145,25 +145,26 @@
         "name": "天玑",
         "title": "天玑 · 平台总线",
         "short": "平台总线",
-        "desc": "统一账号、模型网关与开放能力：七个模块共用的一条平台总线。",
+        "desc": "统一账号、统一契约、模型网关与开放能力：七个模块共用的一条平台总线。",
         "accent": "#4f6ae0",
         "x": 29.5,
         "y": 63,
         "label": "right",
         "auxAngle": 95,
         "auxSpread": 80,
-        "projects": ["helpenx-id", "ai-gateway", "open-platform"],
+        "projects": ["helpenx-id", "helpenx-contracts", "ai-gateway", "open-platform"],
         "micro": {
           "layout": "nexus",
           "eyebrow": "PLATFORM BUS · 平台总线",
           "title": "天玑 · 平台总线",
-          "charLine": "账号 · 网关 · 开放",
-          "lead": "七个模块共用一套账号、一条模型网关与一个开放平台：登录、调用与配额都在这里收口。",
+          "charLine": "账号 · 契约 · 网关 · 开放",
+          "lead": "七个模块共用一套账号、一份契约、一条模型网关与一个开放平台：登录、调用与配额都在这里收口。",
           "core": { "x": 50, "y": 50, "title": "HUB", "note": "统一接入" },
           "nodes": [
             { "id": "identity", "site": "helpenx-id", "char": "户", "label": "统一账号", "x": 22, "y": 52 },
-            { "id": "gateway", "site": "ai-gateway", "char": "网", "label": "模型网关", "x": 50, "y": 22 },
-            { "id": "open", "site": "open-platform", "char": "开", "label": "开放平台", "x": 78, "y": 52 }
+            { "id": "contracts", "site": "helpenx-contracts", "char": "契", "label": "统一契约", "x": 44, "y": 22 },
+            { "id": "gateway", "site": "ai-gateway", "char": "网", "label": "模型网关", "x": 66, "y": 52 },
+            { "id": "open", "site": "open-platform", "char": "开", "label": "开放平台", "x": 88, "y": 52 }
           ],
           "sats": [
             { "x": 50, "y": 84, "text": "配额计费" },
@@ -617,11 +618,23 @@
       "status": "planned",
       "deployed": false,
       "icon": "id",
-      "dividerBefore": { "label": "平台服务", "note": "账号 · 网关 · 开放能力", "countCategory": "platform" },
+      "dividerBefore": { "label": "平台服务", "note": "账号 · 契约 · 网关 · 开放能力", "countCategory": "platform" },
       "tagline": "统一账号与身份中心",
       "description": "七个模块共用一套身份：单点登录、设备与密钥管理、授权范围控制，一次登录即可在 Studio、工具箱与开放平台之间切换，不必为每个产品单独注册。",
       "features": ["单点登录 SSO", "统一用户与设备", "API Key 与密钥托管", "授权范围与角色", "登录审计", "跨产品会话同步"],
       "keywords": ["统一账号", "单点登录", "SSO", "身份认证", "账号中心", "API Key", "密钥管理", "权限控制"]
+    },
+    {
+      "id": "helpenx-contracts",
+      "name": "HelpenX Contracts 统一契约",
+      "url": "https://contracts.helpenx.com/",
+      "category": "platform",
+      "status": "live",
+      "icon": "contract",
+      "tagline": "跨节点统一契约 · JSON Schema 版本化发布",
+      "description": "各节点共用的统一契约库：用 JSON Schema 定义跨服务交换的数据结构，按语义化版本发布不可变的 HTTPS 快照，供开源组件与外部工具直接读取。覆盖 neoflow、neotask、penshot 等，并提供版本清单、Schema 清单与 SHA256 校验。",
+      "features": ["JSON Schema 2020-12", "语义化版本与不可变快照", "版本清单 versions.json", "Schema 清单与 SHA256SUMS", "按 profile 分发", "根路径 / latest 指向最新稳定版", "大版本迁移指南"],
+      "keywords": ["统一契约", "共享契约", "数据契约", "JSON Schema", "契约库", "契约版本", "Schema 校验", "跨节点协议", "Community Contracts", "HelpenX Contracts"]
     },
     {
       "id": "ai-gateway",
