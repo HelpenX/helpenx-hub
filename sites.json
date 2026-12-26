@@ -487,7 +487,7 @@
       "name": "PenShot",
       "url": "https://shot.helpenx.com",
       "category": "studio",
-      "status": "dev",
+      "status": "test",
       "icon": "frames",
       "tagline": "剧本分镜 · 把文字翻译成镜头",
       "description": "把剧本拆成逐镜可投产的分场脚本，保持人物、场景与运镜一致，直接输出适配主流视频模型的提示词。分镜先自检自修，判断不了的转人工调整。",
